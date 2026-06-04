@@ -10,8 +10,6 @@
 
 .container {
   width: 1200px;
-  margin: 0 auto;
-  padding: 0 12px;
 }
 
 body {
@@ -19,6 +17,8 @@ body {
 }
 
 .products-grid {
+    padding-top: 40px;
+    padding-bottom: 40px;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 24px;
@@ -146,18 +146,4 @@ body {
   font-size: 18px;
   font-weight: 700;
   color: var(--secondary-color);
-}
-
-@media (max-width: 700px) {
-  .products-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .product-card:first-child {
-    grid-column: span 1;
-  }
-
-  body {
-    padding: 20px;
-  }
 }
